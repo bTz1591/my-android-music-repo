@@ -1,0 +1,36 @@
+name: Build F-Droid Repo
+
+on:
+  push:
+    paths:
+      - 'repo/*.apk'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-repo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install fdroidserver
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fdroidserver apksigner
+
+      - name: Generate F-Droid index
+        run: |
+          mkdir -p fdroid/repo
+          cp repo/*.apk fdroid/repo/
+          cd fdroid
+          fdroid init
+          fdroid update --create-metadata
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./fdroid/repo

@@ -3,7 +3,7 @@ name: Build F-Droid Repo
 on:
   push:
     paths:
-      - 'repo/*.apk'
+      - 'repository/*.apk'
   workflow_dispatch:
 
 permissions:

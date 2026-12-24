@@ -24,7 +24,7 @@ jobs:
       - name: Generate F-Droid index
         run: |
           mkdir -p fdroid/repo
-          cp repo/*.apk fdroid/repo/
+          cp repository/*.apk fdroid/repo/
           cd fdroid
           fdroid init
           fdroid update --create-metadata

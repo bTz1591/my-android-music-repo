@@ -1,0 +1,12 @@
+Categories:
+  - Multimedia
+License: GPL-3.0-only
+AuthorName: bTz1591
+SourceCode: https://github.com
+IssueTracker: https://github.com
+
+AutoName: Music
+Summary: Lightweight Android music player with karaoke lyrics and equalizer
+Description: |-
+  A clean, lightweight Android music player featuring a built-in equalizer, customizable themes, and synchronized karaoke lyrics support.
+  

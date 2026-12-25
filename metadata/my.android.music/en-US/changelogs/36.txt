@@ -1,0 +1,2 @@
+- change equalizer from as a menu to a button inside of album art
+- change karaoke toggle button icon

@@ -1,0 +1,8 @@
+repo_url: "https://btz1591.github.io/my-android-music-repo/repo"
+repo_name: "My Android Music Repo"
+repo_description: "Custom F-Droid repository"
+keystore: keystore.p12
+keystorepass: android
+keypass: android
+repo_keyalias: repokey
+keydname: "CN=bTz1591, OU=Android, O=MusicRepo, L=Tanza, S=Cavite, C=PH"

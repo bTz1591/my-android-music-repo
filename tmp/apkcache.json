@@ -1,0 +1,151 @@
+{
+  "METADATA_VERSION": 20002,
+  "allow_disabled_algorithms": false,
+  "Music.apk": {
+    "hash": "fa0e4584b9bf7e2cea7c1a088823a296529e7993b6d61b93a86320d9bd05cc7b",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.WRITE_SETTINGS",
+        null
+      ],
+      [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.INTERNET",
+        null
+      ],
+      [
+        "android.permission.READ_PHONE_STATE",
+        null
+      ],
+      [
+        "android.permission.BROADCAST_STICKY",
+        null
+      ],
+      [
+        "android.permission.STATUS_BAR",
+        null
+      ],
+      [
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        null
+      ],
+      [
+        "android.permission.EXPAND_STATUS_BAR",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.STOP_APP_SWITCHES",
+        null
+      ],
+      [
+        "android.permission.MOUNT_UNMOUNT_FILESYSTEMS",
+        null
+      ],
+      [
+        "android.permission.NFC",
+        null
+      ],
+      [
+        "android.permission.GET_TASKS",
+        null
+      ],
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "android.permission.WRITE_MEDIA_STORAGE",
+        null
+      ],
+      [
+        "android.permission.READ_MEDIA_STORAGE",
+        null
+      ],
+      [
+        "android.permission.ACCESS_MEDIA_LOCATION",
+        null
+      ],
+      [
+        "android.permission.MANAGE_MEDIA",
+        null
+      ],
+      [
+        "android.permission.READ_MEDIA_AUDIO",
+        null
+      ],
+      [
+        "android.permission.READ_MEDIA_IMAGES",
+        null
+      ],
+      [
+        "android.permission.READ_MEDIA_VIDEO",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        null
+      ],
+      [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        32
+      ],
+      [
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        32
+      ],
+      [
+        "android.permission.MANAGE_EXTERNAL_STORAGE",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {
+      "240": "res/mipmap-hdpi-v4/ic_launcher.png",
+      "160": "res/mipmap-mdpi-v4/ic_launcher.png",
+      "120": "res/mipmap-ldpi-v4/ic_launcher.png",
+      "320": "res/mipmap-xhdpi-v4/ic_launcher.png",
+      "480": "res/mipmap-xxhdpi-v4/ic_launcher.png",
+      "640": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+      "-1": "res/mipmap-mdpi-v4/ic_launcher.png"
+    },
+    "icons": {
+      "640": "my.android.music.34.png",
+      "480": "my.android.music.34.png",
+      "320": "my.android.music.34.png",
+      "240": "my.android.music.34.png",
+      "160": "my.android.music.34.png",
+      "120": "my.android.music.34.png",
+      "0": "my.android.music.34.png"
+    },
+    "antiFeatures": {},
+    "packageName": "my.android.music",
+    "versionCode": 34,
+    "name": "Music",
+    "versionName": "13.0.0-eng.rlk-buildsrv2.2604240000",
+    "minSdkVersion": 23,
+    "targetSdkVersion": 34,
+    "sig": "cdf9854045ddc30127b824f3f893dbae",
+    "signer": "6215f00baa4bf18bab5792fc796bfc5555917240f14f7c7e672d956888d75c96",
+    "size": 2161468,
+    "apkName": "Music.apk",
+    "icon": "my.android.music.34.png",
+    "added": 1798158099.414722
+  }
+}

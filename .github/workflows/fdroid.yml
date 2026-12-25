@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - 'repository/*.apk'
+      - 'metadata/**'
+      - 'repo-assets/**'
   workflow_dispatch:
 
 permissions:
@@ -23,11 +25,17 @@ jobs:
 
       - name: Generate F-Droid index
         run: |
-          mkdir -p build/fdroid/repo
+          mkdir -p build/fdroid/repo/icons
           cp repository/*.apk build/fdroid/repo/
+          if [ -d metadata ]; then
+            cp -r metadata build/fdroid/
+          fi
+          if [ -f repo-assets/icon.png ]; then
+            cp repo-assets/icon.png build/fdroid/repo/icons/icon.png
+          fi
           cd build/fdroid
           keytool -genkey -v -keystore keystore.p12 -storetype PKCS12 -alias repokey -keyalg RSA -keysize 2048 -validity 10000 -storepass android -keypass android -dname "CN=bTz1591, OU=Android, O=MusicRepo, L=Tanza, S=Cavite, C=PH"
-          printf 'repo_url: "https://btz1591.github.io/my-android-music-repo/repo"\nrepo_name: "My Android Music Repo"\nrepo_description: "Custom F-Droid repository"\nkeystore: keystore.p12\nkeystorepass: android\nkeypass: android\nrepo_keyalias: repokey\nkeydname: "CN=bTz1591, OU=Android, O=MusicRepo, L=Tanza, S=Cavite, C=PH"\n' > config.yml
+          printf 'repo_url: "https://btz1591.github.io/my-android-music-repo/repo"\nrepo_name: "My Android Music Repo"\nrepo_description: "Custom F-Droid repository"\nrepo_icon: "icons/icon.png"\nkeystore: keystore.p12\nkeystorepass: android\nkeypass: android\nrepo_keyalias: repokey\nkeydname: "CN=bTz1591, OU=Android, O=MusicRepo, L=Tanza, S=Cavite, C=PH"\n' > config.yml
           chmod 600 config.yml
           fdroid update --create-metadata --use-date-from-apk
           touch .nojekyll

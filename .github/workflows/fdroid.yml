@@ -27,7 +27,8 @@ jobs:
           cp repository/*.apk build/fdroid/repo/
           cd build/fdroid
           keytool -genkey -v -keystore keystore.p12 -storetype PKCS12 -alias repokey -keyalg RSA -keysize 2048 -validity 10000 -storepass android -keypass android -dname "CN=bTz1591, OU=Android, O=MusicRepo, L=Tanza, S=Cavite, C=PH"
-          printf 'repo_url: "https://btz1591.github.io/my-android-music-repo/repo"\nrepo_name: "My Android Music Repo"\nrepo_description: "Custom F-Droid repository"\nkeystore: keystore.p12\nkeystorepass: android\nkeypass: android\nkeydname: "CN=bTz1591, OU=Android, O=MusicRepo, L=Tanza, S=Cavite, C=PH"\n' > config.yml
+          printf 'repo_url: "https://btz1591.github.io/my-android-music-repo/repo"\nrepo_name: "My Android Music Repo"\nrepo_description: "Custom F-Droid repository"\nkeystore: keystore.p12\nkeystorepass: android\nkeypass: android\nrepo_keyalias: repokey\nkeydname: "CN=bTz1591, OU=Android, O=MusicRepo, L=Tanza, S=Cavite, C=PH"\n' > config.yml
+          chmod 600 config.yml
           fdroid update --create-metadata --use-date-from-apk
           touch .nojekyll
 

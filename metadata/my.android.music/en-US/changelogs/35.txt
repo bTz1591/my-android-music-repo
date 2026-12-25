@@ -1,0 +1,2 @@
+- Fixed dialog state during theme and rotation changes
+- Improved lyric view performance and stability

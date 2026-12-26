@@ -1,0 +1,1 @@
+- Equalizer default value upon freshly installed changed

@@ -6,7 +6,7 @@ SourceCode: https://github.com
 IssueTracker: https://github.com
 
 AutoName: Music
-Summary: Lightweight Android music player with karaoke lyrics and equalizer
+Summary: Lightweight Android Music Player that support a .lrc file and a built-in equalizer
 Description: |-
-  A clean, lightweight Android music player featuring a built-in equalizer, customizable themes, and synchronized karaoke lyrics support.
+  A Clean, Lightweight Android Music Player featuring a built-in equalizer, supports day night themes, and synchronized scrolling .lrc file support.
   

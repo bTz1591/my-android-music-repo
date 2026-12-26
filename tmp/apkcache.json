@@ -2,7 +2,7 @@
   "METADATA_VERSION": 20002,
   "allow_disabled_algorithms": false,
   "Music.apk": {
-    "hash": "373ce32a8f4bbd654f1b0883b1c49a2f655f2f0cd0909b30e3a38513b6d5005e",
+    "hash": "5d822c7f8a62ee3accfda09ef71c086ab1993b52adaa58bd5349efa2cb98b653",
     "hashType": "sha256",
     "uses-permission": [
       [
@@ -126,26 +126,26 @@
       "-1": "res/mipmap-mdpi-v4/ic_launcher.png"
     },
     "icons": {
-      "640": "my.android.music.36.png",
-      "480": "my.android.music.36.png",
-      "320": "my.android.music.36.png",
-      "240": "my.android.music.36.png",
-      "160": "my.android.music.36.png",
-      "120": "my.android.music.36.png",
-      "0": "my.android.music.36.png"
+      "640": "my.android.music.37.png",
+      "480": "my.android.music.37.png",
+      "320": "my.android.music.37.png",
+      "240": "my.android.music.37.png",
+      "160": "my.android.music.37.png",
+      "120": "my.android.music.37.png",
+      "0": "my.android.music.37.png"
     },
     "antiFeatures": {},
     "packageName": "my.android.music",
-    "versionCode": 36,
+    "versionCode": 37,
     "name": "Music",
-    "versionName": "13.1.1-eng.rlk-buildsrv2.2604240000",
+    "versionName": "13.1.2-eng.rlk-buildsrv2.2604440000",
     "minSdkVersion": 23,
     "targetSdkVersion": 34,
     "sig": "8bd1f59c0b716602bd02cfdbc18eae3e",
     "signer": "67a2388b7cb5762b89e250087a9f9709cd08619d4daa77475d2a5ca9b87556dd",
     "size": 2161468,
     "apkName": "Music.apk",
-    "icon": "my.android.music.36.png",
-    "added": 1798243445.161536
+    "icon": "my.android.music.37.png",
+    "added": 1798243590.076014
   }
 }

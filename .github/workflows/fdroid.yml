@@ -6,6 +6,7 @@ on:
       - 'repository/*.apk'
       - 'metadata/**'
       - 'repo-assets/**'
+      - 'index.html'
   workflow_dispatch:
 
 permissions:
@@ -29,6 +30,9 @@ jobs:
           cp repository/*.apk build/fdroid/repo/
           if [ -d metadata ]; then
             cp -r metadata build/fdroid/
+          fi
+          if [ -f index.html ]; then
+            cp index.html build/fdroid/
           fi
           REPO_ICON_LINE=""
           if [ -f repo-assets/icon_mono.png ]; then

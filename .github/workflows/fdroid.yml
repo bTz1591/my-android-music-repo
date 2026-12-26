@@ -7,6 +7,8 @@ on:
       - 'metadata/**'
       - 'repo-assets/**'
       - 'index.html'
+      - 'sitemap.xml'
+      - 'robots.txt'
   workflow_dispatch:
 
 permissions:
@@ -33,6 +35,12 @@ jobs:
           fi
           if [ -f index.html ]; then
             cp index.html build/fdroid/
+          fi
+          if [ -f sitemap.xml ]; then
+            cp sitemap.xml build/fdroid/
+          fi
+          if [ -f robots.txt ]; then
+            cp robots.txt build/fdroid/
           fi
           REPO_ICON_LINE=""
           if [ -f repo-assets/icon_mono.png ]; then

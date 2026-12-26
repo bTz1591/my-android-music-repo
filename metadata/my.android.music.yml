@@ -5,6 +5,7 @@ AuthorName: bTz1591
 SourceCode: https://github.com
 IssueTracker: https://github.com
 
+Name: bTzMusic
 AutoName: Music
 Summary: Lightweight Android Music Player that support a .lrc file and a built-in equalizer
 Description: |-

@@ -51,6 +51,12 @@
       margin: 10px 0;
       font-size: 0.9rem;
     }
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
     .btn {
       display: inline-block;
       background: #1db954;
@@ -59,7 +65,22 @@
       text-decoration: none;
       padding: 12px 18px;
       border-radius: 8px;
-      margin-top: 8px;
+    }
+    .qr-box {
+      text-align: center;
+      margin: 16px 0;
+    }
+    .qr-box img {
+      background: #fff;
+      padding: 10px;
+      border-radius: 10px;
+      max-width: 180px;
+      height: auto;
+    }
+    .qr-box p {
+      font-size: 0.85rem;
+      color: #aaa;
+      margin: 6px 0 0;
     }
     ul {
       padding-left: 20px;
@@ -76,11 +97,25 @@
 
     <div class="card">
       <h2>Install via F-Droid</h2>
-      <p>Copy the repository URL below and add it inside your <strong>F-Droid</strong> app (<em>Settings → Repositories → +</em>):</p>
+      <p>Tap the button below on Android to add this repository to <strong>F-Droid</strong> in one tap:</p>
+
+      <div class="btn-group">
+        <a class="btn" href="fdroidrepos://btz1591.github.io/my-android-music-repo/repo?fingerprint=965973352C4D53DD034883BB1CF4AAF92D7FBA3F3E7FDFEA03BDDB5DF495C9E5">+ Add to F-Droid (1-Tap)</a>
+      </div>
+
+      <div class="qr-box">
+        <img src="repo/index.png" alt="Scan QR code to add bTzMusic F-Droid repository" />
+        <p>Or scan this QR code inside your F-Droid app</p>
+      </div>
+
+      <p style="font-size: 0.9rem; color: #bbb; margin-bottom: 4px;">Manual repository URL (<em>Settings → Repositories → +</em>):</p>
       <code>https://btz1591.github.io/my-android-music-repo/repo</code>
-      <a class="btn" href="https://github.com/bTz1591">View on GitHub</a>
-      <a class="btn" style="background: #ff5e5b; color: #fff; margin-left: 8px;" href="https://ko-fi.com/t0y15">Support on Ko-fi</a>
-      <a class="btn" style="background: #fa5c5c; color: #fff; margin-left: 8px; margin-top: 8px;" href="https://btz1591.itch.io/btzmusic">Download APK on itch.io</a>
+
+      <div class="btn-group">
+        <a class="btn" style="background: #333; color: #fff;" href="https://github.com/bTz1591">View on GitHub</a>
+        <a class="btn" style="background: #ff5e5b; color: #fff;" href="https://ko-fi.com/t0y15">Support on Ko-fi</a>
+        <a class="btn" style="background: #fa5c5c; color: #fff;" href="https://btz1591.itch.io/btzmusic">Download APK on itch.io</a>
+      </div>
     </div>
 
     <div class="card">
@@ -89,7 +124,7 @@
         <li>Synchronized LRC, that can be display as karaoke if an .offvocal file of your songs exist</li>
         <li>Single-line and multi-line lyrics modes</li>
         <li>Built-in audio equalizer with preset and loudness enhance controls</li>
-        <li>Direct updates through the official F-Droid repository</li>
+        <li>Direct updates through your self-hosted F-Droid repository</li>
       </ul>
     </div>
   </div>

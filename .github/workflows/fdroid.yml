@@ -43,8 +43,8 @@ jobs:
             cp robots.txt build/fdroid/
           fi
           REPO_ICON_LINE=""
-          if [ -f repo-assets/icon_mono.png ]; then
-            cp repo-assets/icon_mono.png build/fdroid/repo/icons/icon.png
+          if [ -f repo-assets/icon_adaptive_light.png ]; then
+            cp repo-assets/icon_adaptive_light.png build/fdroid/repo/icons/icon.png
             REPO_ICON_LINE='repo_icon: "icon.png"'
           fi
           cd build/fdroid
